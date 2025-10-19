@@ -1,0 +1,14 @@
+.content {
+	width: 300px;
+	height: 350px;
+	border: 2px solid red;
+	padding: 12px 10px;
+	
+}
+
+.result{
+  display: flex;
+	gap: 20px;
+	color: blueviolet;
+  background-color: white;
+}

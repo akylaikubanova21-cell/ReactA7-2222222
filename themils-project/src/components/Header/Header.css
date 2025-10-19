@@ -1,0 +1,63 @@
+.headerContainer {
+  position: fixed;    
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  box-shadow: 0 0.1px white;
+  z-index: 1000;        
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.headerInner {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+}
+
+
+.logoImage {
+  width: 300px;
+  height: auto;
+}
+
+.navLinks {
+  display: flex;
+  gap: 30px;
+}
+
+.navLink {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+
+.navLink:hover {
+  color: lightblue;
+}
+
+.searchInput {
+  width: 80px;
+  height: 20px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: black;
+  border: 1px solid black;
+  background-color: white;
+  outline: none;
+  transition: all 0.3s;
+}
+
+.searchInput:focus {
+  border-color: white;
+  box-shadow: 0 0 5px white;
+}
